@@ -22,10 +22,12 @@ import 'src/id/oploverz/source.dart';
 import 'src/id/otakudesu/source.dart';
 import 'src/it/animesaturn/source.dart';
 import 'src/pt/animesvision/source.dart';
+import 'src/pt/q1n/source.dart';
 import 'src/sq/filma24/source.dart';
 import 'src/tr/diziwatch/source.dart';
 
 List<Source> dartAnimesourceList = [
+  q1n,
   gogoanimeSource,
   franimeSource,
   otakufr,
